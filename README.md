@@ -42,7 +42,7 @@ I have knowledge of Manual Software Testing and practical experience in testing 
 
 ## Academic Project
 
-# Hostel Management System
+### Hostel Management System
 
 - Developed as a team project.
 - Frontend: Java (NetBeans)
@@ -50,7 +50,7 @@ I have knowledge of Manual Software Testing and practical experience in testing 
 - Database: MS Access
 - Worked as Team Lead.
 
-# KSRTC Website – Manual Testing
+### KSRTC Website – Manual Testing
 
 Performed manual testing based on the Functional Requirement Document (FRD).
 
